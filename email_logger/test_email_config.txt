@@ -1,0 +1,4 @@
+email=diane.hart@ardencoaching.info
+password=Password@123
+imap_server=imap.titan.email
+imap_port=993

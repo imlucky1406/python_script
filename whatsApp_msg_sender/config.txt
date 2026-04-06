@@ -1,0 +1,19 @@
+
+# -------- WhatsApp Config --------
+WHATSAPP_URL=http://localhost:3000
+WHATSAPP_API_KEY=6b051d82b4bf4290a6717b6292655d20
+SESSION=default
+
+# -------- Country-code / DELAY --------
+COUNTRY_CODE=91
+
+# -------- GET-chatId / LIMIT--------
+OWNER_CHATID=919016772742@c.us
+LIMIT=4
+
+# sudo docker run -d \
+# --name waha \
+# --restart unless-stopped \
+# -p 3000:3000 \
+# -e WHATSAPP_API_KEY=6b051d82b4bf4290a6717b6292655d20 \
+# devlikeapro/waha

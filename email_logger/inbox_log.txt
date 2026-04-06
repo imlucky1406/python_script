@@ -1,0 +1,9 @@
+[2026-01-26 13:26:01] sender -> Diane Hart message -> TEST EMAIL - 20260126073653 — This is a test email sent at 2026-01-26 07:36:53
+[2026-01-26 13:28:59] sender -> Accounting message -> [Request received] — ##- Please type your reply above this line -## Your request (334277) has been received and is being
+[2026-01-26 13:33:39] sender -> Diane Hart message -> TEST EMAIL - 20260126073653 — This is a test email sent at 2026-01-26 07:36:53
+[2026-01-26 15:10:34] sender -> <support@mamyz.co.uk> message -> Don’t land up in Spam! Improve your email reputation by setting up DKIM.
+[2026-01-26 16:15:05] sender -> <support@mamyz.co.uk> message -> This is a test email sent at 2026-01-26 07:36:53
+[2026-01-26 16:18:22] sender -> <support@mamyz.co.uk> message -> This is a test email sent at 2026-01-26 10:46:18
+[2026-01-26 18:35:49] sender -> <support@mamyz.co.uk> message -> Hello A P / Accounting Team, As requested by Joe, I am sharing the attached open financial record fo
+[2026-01-26 18:38:20] sender -> <support@mamyz.co.uk> message -> Hello A P / Accounting Team, As requested by Joe, I am sharing the attached open financial record fo
+[2026-01-26 18:39:23] <support@mamyz.co.uk> Hello A P / Accounting Team, As requested by Joe, I am sharing the attached open financial record fo
