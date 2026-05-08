@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Profile Messenger",
+  "version": "1.0.0",
+  "description": "Reads the current LinkedIn page URL, appends profile URLs to CSV, and can fill or send messages from a template.",
+  "permissions": ["activeTab", "tabs", "scripting"],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "https://linkedin.com/*"
+  ],
+  "action": {
+    "default_title": "LinkedIn Messenger"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://linkedin.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
