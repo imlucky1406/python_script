@@ -1,6 +1,7 @@
-firstName, lastName, domainName
-steve, jobs, apple.com
-sundar, pichai, google.com
-larry, page, google.com
-sergey, brin, google.com
-mark, zuckerberg, meta.com
+firstName,lastName,domainName,suggestion
+steve,jobs,apple.com,steve@apple.com
+sundar,pichai,google.com,sundarpichai@google.com
+larry,page,google.com,lpage@google.com
+sergey,brin654,google.com,sergey@google.com
+mark,zuckerberg,meta.com,mark@meta.com
+lucky,sonkusare1406,gmail.com,luckysonkusare1406@gmail.com
